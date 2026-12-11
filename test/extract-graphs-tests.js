@@ -41,4 +41,19 @@ describe('Extract graphs from a card', function () {
       }
     })
   })
+
+  it('finds a graph inside a Stepper step (sc-35269)', function () {
+    const graphs = extractGraphs({
+      type: 'AdaptiveCard',
+      body: [{
+        type: 'Stepper',
+        id: 'steps',
+        steps: [
+          { type: 'Step', title: 'One', items: [] },
+          { type: 'Step', title: 'Two', items: [{ id: 'stepGraph', type: 'Graph', stats: { mean: 1 } }] }
+        ]
+      }]
+    })
+    expect(graphs).to.eql({ stepGraph: { options: { mean: 1 } } })
+  })
 })
