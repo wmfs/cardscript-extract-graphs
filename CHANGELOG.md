@@ -1,3 +1,29 @@
+## [1.2.2](https://github.com/wmfs/cardscript-extract-graphs/compare/v1.2.1...v1.2.2) (2026-12-11)
+
+### Bug Fix(es) :bug:
+
+* [sc-35269] cardscript-extract-graphs: Graphs inside a Stepper are never extracted ('Steppers' typo) ([#253](https://github.com/wmfs/cardscript-extract-graphs/issues/253)) ([868a08a](https://github.com/wmfs/cardscript-extract-graphs/commit/868a08a0048b668f5116cb8966f9c5b8e93d30b6))
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** fix conventionalcommit versions [sc-34125] ([a7c6f40](https://github.com/wmfs/cardscript-extract-graphs/commit/a7c6f4099aee8320c77023792073d577cd3cce40))
+* **deps-dev:** update dependency @wmfs/cardscript-examples to v1.23.1 ([#240](https://github.com/wmfs/cardscript-extract-graphs/issues/240)) ([ce2aa7c](https://github.com/wmfs/cardscript-extract-graphs/commit/ce2aa7ce3f8193d1e23adad1b0c33fc363618857))
+* **deps-dev:** update dependency conventional-changelog-conventionalcommits to v10.4.0 ([#241](https://github.com/wmfs/cardscript-extract-graphs/issues/241)) ([9a4ff2d](https://github.com/wmfs/cardscript-extract-graphs/commit/9a4ff2dcff96388b7fe08274c7c063dc876e85f3))
+* **deps-dev:** update dependency conventional-changelog-conventionalcommits to v10.4.1 ([#246](https://github.com/wmfs/cardscript-extract-graphs/issues/246)) ([aaa444c](https://github.com/wmfs/cardscript-extract-graphs/commit/aaa444cd35131799209a497e4ac1e9d4793f37b8))
+* **deps-dev:** update dependency cz-conventional-changelog to v6 ([#251](https://github.com/wmfs/cardscript-extract-graphs/issues/251)) ([8a7aae3](https://github.com/wmfs/cardscript-extract-graphs/commit/8a7aae3de23086990ebc59a47a7b86cf6bdd5cb7))
+* **deps-dev:** update dependency mocha to v12 ([#242](https://github.com/wmfs/cardscript-extract-graphs/issues/242)) ([f9c1ea9](https://github.com/wmfs/cardscript-extract-graphs/commit/f9c1ea9b4733171dc86a2983fb3721940134834f))
+* **deps-dev:** update dependency mocha to v12.0.1 ([#243](https://github.com/wmfs/cardscript-extract-graphs/issues/243)) ([39dc869](https://github.com/wmfs/cardscript-extract-graphs/commit/39dc8698c77e26582975c4daa1a87056b30fe10e))
+* **deps-dev:** update dependency mocha to v12.0.2 ([#244](https://github.com/wmfs/cardscript-extract-graphs/issues/244)) ([409c04e](https://github.com/wmfs/cardscript-extract-graphs/commit/409c04e232bf21dfc518cf04baa939c538fd3c2b))
+* **deps-dev:** update dependency mocha to v12.0.3 ([#245](https://github.com/wmfs/cardscript-extract-graphs/issues/245)) ([ab2469f](https://github.com/wmfs/cardscript-extract-graphs/commit/ab2469f16e4729d196b71c978fb5ac69cc61252b))
+* **deps-dev:** update dependency semantic-release to v26 ([#252](https://github.com/wmfs/cardscript-extract-graphs/issues/252)) ([2906165](https://github.com/wmfs/cardscript-extract-graphs/commit/290616580e6101f882ec43c2267b240eebd38374))
+
+### CICD Configuration Changes :construction_worker:
+
+* add tymly-ci commit check [sc-34622] ([f9bb606](https://github.com/wmfs/cardscript-extract-graphs/commit/f9bb6065e92c92eaabcefba59e9153dc51ff0755))
+* use github-app-token orb for release token [sc-34101] ([#247](https://github.com/wmfs/cardscript-extract-graphs/issues/247)) ([ee831c6](https://github.com/wmfs/cardscript-extract-graphs/commit/ee831c63a1f22f353ab3fbe0df825e006926de32))
+* use shared renovate preset [sc-34117] ([#248](https://github.com/wmfs/cardscript-extract-graphs/issues/248)) ([8f30b33](https://github.com/wmfs/cardscript-extract-graphs/commit/8f30b33b17fc7405c7963d93a94c44f3a9575abf))
+* use wmfs/tymly-ci@1 [sc-34622] ([#250](https://github.com/wmfs/cardscript-extract-graphs/issues/250)) ([f0623b1](https://github.com/wmfs/cardscript-extract-graphs/commit/f0623b12f9ae1397ddf0d4fad6df308122eb0c34))
+
 ## [1.2.1](https://github.com/wmfs/cardscript-extract-graphs/compare/v1.2.0...v1.2.1) (2026-08-14)
 
 ## [1.2.0](https://github.com/wmfs/cardscript-extract-graphs/compare/v1.1.0...v1.2.0) (2025-10-21)
