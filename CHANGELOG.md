@@ -1,3 +1,15 @@
+## [1.3.0](https://github.com/wmfs/cardscript-extract-graphs/compare/v1.2.2...v1.3.0) (2026-12-22)
+
+### New Feature(s) :rocket:
+
+* [sc-35263] Retire Input.ApiLookup: lookups with independent inputs and Action.ApiLookup ([#257](https://github.com/wmfs/cardscript-extract-graphs/issues/257)) ([9f3af47](https://github.com/wmfs/cardscript-extract-graphs/commit/9f3af4713598972d4de24e4cdf91093f77de1aba))
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update dependency @wmfs/cardscript-examples to v1.24.0 ([#254](https://github.com/wmfs/cardscript-extract-graphs/issues/254)) ([5b14d4c](https://github.com/wmfs/cardscript-extract-graphs/commit/5b14d4cd1824d1cd79d14c59a8e4948569c7e87f))
+* **deps-dev:** update dependency @wmfs/cardscript-examples to v1.26.0 ([#256](https://github.com/wmfs/cardscript-extract-graphs/issues/256)) ([c260d3b](https://github.com/wmfs/cardscript-extract-graphs/commit/c260d3b6d6ba7f4d24e927539604c2f8be46f0ab))
+* **deps-dev:** update devdependencies (non-major) ([#255](https://github.com/wmfs/cardscript-extract-graphs/issues/255)) ([6441609](https://github.com/wmfs/cardscript-extract-graphs/commit/644160946164a8092e552f6f8214b79bab3c59f8))
+
 ## [1.2.2](https://github.com/wmfs/cardscript-extract-graphs/compare/v1.2.1...v1.2.2) (2026-12-11)
 
 ### Bug Fix(es) :bug:
